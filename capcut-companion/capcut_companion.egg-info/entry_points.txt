@@ -1,0 +1,2 @@
+[console_scripts]
+capcut-companion = capcut_companion.cli:main

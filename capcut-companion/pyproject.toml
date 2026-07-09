@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "capcut-companion"
+version = "0.1.0"
+description = "Pre-edit companion for CapCut: cuts repeated takes and places Riftbound card overlays before you open the editor"
+requires-python = ">=3.10"
+dependencies = [
+    "pycapcut>=0.0.3",
+    "anthropic>=0.40",
+    "requests>=2.28",
+]
+
+[project.optional-dependencies]
+transcribe = ["faster-whisper>=1.0"]
+dev = ["pytest>=8", "pillow>=10", "imageio-ffmpeg>=0.5"]
+
+[project.scripts]
+capcut-companion = "capcut_companion.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["capcut_companion*"]

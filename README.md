@@ -4,7 +4,13 @@ Goal: speed up two slow parts of a CapCut edit — (1) finding the best take amo
 
 **The recommendation: keep CapCut, build a companion tool.** Don't build into OpenCut.
 
-[`FABLE_PROMPT.md`](FABLE_PROMPT.md) is the ready-to-paste prompt for Fable to build that tool. Fill in the bracketed placeholders (key location, API budget) before pasting.
+**The tool is built:** [`capcut-companion/`](capcut-companion/) — install it, set an
+Anthropic API key, run `capcut-companion process recording.mp4`, and open CapCut to a
+draft with the bad takes already cut and card images already placed. See its
+[README](capcut-companion/README.md) for setup and the verification checklist.
+
+[`FABLE_PROMPT.md`](FABLE_PROMPT.md) is the prompt it was built from (kept for reference
+and future iterations).
 
 ## Why this shape, and not OpenCut
 
